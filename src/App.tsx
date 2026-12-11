@@ -24,7 +24,7 @@ import {
 
 const ALL_PRODUCTS = (productsData as { products: StorefrontProduct[] }).products;
 const ALL_CATEGORIES = (categoriesData as { categories: StorefrontCategory[] }).categories;
-const ERP_BASE_URL = 'http://localhost:5173';
+const ERP_BASE_URL = (import.meta.env.VITE_ERP_APP_URL || 'http://localhost:5173').replace(/\/$/, '');
 const PAGE_SIZE = 24;
 
 function formatINR(value: number) {

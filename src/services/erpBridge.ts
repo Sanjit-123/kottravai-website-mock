@@ -1,9 +1,10 @@
 import { TriggerOrderPayload } from '../types';
 
-const STOREFRONT_KEY = 'kottravai-storefront-dev-key';
+const API_BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
+const STOREFRONT_KEY = import.meta.env.VITE_STOREFRONT_KEY || 'kottravai-storefront-dev-key';
 
 async function storefrontFetch<T>(path: string, init: RequestInit = {}): Promise<T> {
-  const res = await fetch(`/api/storefront${path}`, {
+  const res = await fetch(`${API_BASE}/storefront${path}`, {
     ...init,
     headers: {
       'Content-Type': 'application/json',
