@@ -1,0 +1,80 @@
+{
+  "source": "Kottravai",
+  "source_url": "https://www.kottravai.in/",
+  "total_categories": 8,
+  "total_live_products": 235,
+  "categories": [
+    {
+      "name": "Handicrafts",
+      "slug": "handicrafts",
+      "parent_category": null,
+      "url": "https://www.kottravai.in/category/handicrafts",
+      "displayed_product_count": 206,
+      "extracted_product_count": 206,
+      "direct_assigned_count": 1
+    },
+    {
+      "name": "Hampers",
+      "slug": "hampers",
+      "parent_category": null,
+      "url": "https://www.kottravai.in/category/hampers",
+      "displayed_product_count": 29,
+      "extracted_product_count": 29,
+      "direct_assigned_count": 29
+    },
+    {
+      "name": "Coconut Shell Products",
+      "slug": "coconut-shell-products",
+      "parent_category": "Handicrafts",
+      "url": "https://www.kottravai.in/category/coconut-shell-products",
+      "displayed_product_count": 37,
+      "extracted_product_count": 37,
+      "direct_assigned_count": 37
+    },
+    {
+      "name": "Handmade Jewellery",
+      "slug": "handmade-jewellery",
+      "parent_category": "Handicrafts",
+      "url": "https://www.kottravai.in/category/handmade-jewellery",
+      "displayed_product_count": 148,
+      "extracted_product_count": 148,
+      "direct_assigned_count": 48
+    },
+    {
+      "name": "Festival Wear",
+      "slug": "festival-wear",
+      "parent_category": "Handmade Jewellery",
+      "url": "https://www.kottravai.in/category/festival-wear",
+      "displayed_product_count": 50,
+      "extracted_product_count": 50,
+      "direct_assigned_count": 50
+    },
+    {
+      "name": "Bridal Set",
+      "slug": "bridal-set",
+      "parent_category": "Handmade Jewellery",
+      "url": "https://www.kottravai.in/category/bridal-set",
+      "displayed_product_count": 1,
+      "extracted_product_count": 1,
+      "direct_assigned_count": 1
+    },
+    {
+      "name": "Daily Wear",
+      "slug": "daily-wear",
+      "parent_category": "Handmade Jewellery",
+      "url": "https://www.kottravai.in/category/daily-wear",
+      "displayed_product_count": 49,
+      "extracted_product_count": 49,
+      "direct_assigned_count": 49
+    },
+    {
+      "name": "Banana Fiber Products",
+      "slug": "banana-fiber-products",
+      "parent_category": "Handicrafts",
+      "url": "https://www.kottravai.in/category/banana-fiber-products",
+      "displayed_product_count": 20,
+      "extracted_product_count": 20,
+      "direct_assigned_count": 20
+    }
+  ]
+}

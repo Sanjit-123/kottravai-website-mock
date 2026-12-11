@@ -1,0 +1,32 @@
+{
+  "source": "Kottravai",
+  "source_url": "https://www.kottravai.in/",
+  "scraping_completion_status": "completed_with_full_coverage",
+  "total_products_discovered_shop_live": 235,
+  "total_products_discovered_sitemap": 235,
+  "total_products_sidebar_all_counter_note": "Shop sidebar displays 267 under All Products (includes 32 non-live/unpublished items filtered out by isLive===false on the public storefront); public storefront & sitemap expose 235 live products.",
+  "total_products_successfully_extracted": 235,
+  "total_categories_discovered": 8,
+  "failed_product_urls": [],
+  "duplicate_products_removed": 0,
+  "products_with_missing_images": 0,
+  "products_with_missing_images_urls": [],
+  "products_with_missing_prices": 0,
+  "products_with_missing_prices_urls": [],
+  "image_validation": {
+    "total_unique_image_urls": 584,
+    "valid_http_200_count": 584,
+    "broken_image_count": 0,
+    "broken_images": [],
+    "local_download_note": "Original high-resolution image URLs preserved and HTTP-verified; local image mirroring skipped per Section 7 of Kottravai Terms of Service (prohibiting unauthorized copying/distribution of website images)."
+  },
+  "field_coverage": {
+    "with_original_price_and_discount": 37,
+    "with_specifications": 235,
+    "with_materials_used": 172,
+    "with_dimensions": 18,
+    "with_weight": 97,
+    "with_brand": 82,
+    "with_ratings_and_reviews": 94
+  }
+}
